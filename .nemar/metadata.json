@@ -1,0 +1,90 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Hristo Dimitrov": {
+      "orcid": "0000-0003-1139-1003"
+    },
+    "Anthony M. J. Bull": {
+      "orcid": "0000-0002-4473-8264"
+    },
+    "Dario Farina": {
+      "orcid": "0000-0002-7883-2697"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.22227337",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-023-02679-x",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001119",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001119",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "2.41 GB (22 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A multimodal dataset of high-density surface electromyography (EMG), inertial measurement unit (IMU), kinetic, and kinematic recordings from 10 participants performing a range of locomotion activities. Tasks include level-ground walking and stair and ramp navigation. This BIDS conversion is signal-identical to the original figshare release and is intended to support research on human locomotion and neuromechanics.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "high-density EMG"
+    },
+    {
+      "term": "IMU"
+    },
+    {
+      "term": "kinematics"
+    },
+    {
+      "term": "kinetics"
+    },
+    {
+      "term": "Locomotion",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008124"
+    },
+    {
+      "term": "stairs and ramps"
+    }
+  ],
+  "source_hash": "b7d8f0ca1533b1d0a0b03c8a9085288292198240855db8db437a37d56bac0e22"
+}

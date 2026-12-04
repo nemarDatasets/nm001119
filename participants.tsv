@@ -1,0 +1,11 @@
+participant_id	sex	age	weight_kg	height_cm	imu_dist_knee_cm	imu_dist_ankle_cm	recordings
+sub-01	M	26	79.4	174	19.5	22.5	2
+sub-02	M	27	81.5	198	20.5	23.5	2
+sub-03	M	25	58.4	165	20.5	22.1	2
+sub-04	F	26	64.4	154	17.5	18	2
+sub-05	F	26	44.8	160	17.5	19	2
+sub-06	F	29	57	162	18.5	18	2
+sub-07	M	29	87.2	184	22.5	22.6	2
+sub-08	M	35	60.4	160	19	21.5	2
+sub-09	F	24	64.7	178	17.5	21.5	2
+sub-10	F	25	67.6	155	19.3	16.5	2

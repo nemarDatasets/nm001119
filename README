@@ -1,0 +1,27 @@
+# High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities
+
+## What this dataset is
+
+BIDS (raw) neurophysiology dataset: High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities. This deposit contains 10 participant(s); task(s): levelground, stairsramps. Source record: https://figshare.com/articles/dataset/22227337.
+References
+----------
+Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896).https://doi.org/10.21105/joss.01896
+
+In preparation
+
+## Citation and contact
+
+Hristo Dimitrov, Anthony M. J. Bull, Dario Farina. "High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities". https://figshare.com/articles/dataset/22227337. This deposit is a signal-identical BIDS conversion of that release.
+
+## Conversion
+
+Converted to BIDS-compliant files (`DatasetType`: `raw`) using MNE-BIDS without altering the underlying signal values.
+
+## Licence and ethics status (2026-12-04)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The experimental evaluations were approved by the research ethics committee at Imperial College London (21IC6941) and were conducted according to the declaration of Helsinki. Written informed consent was provided to all participants prior to their participation.
+
+## At a glance
+
+- 10 participant(s); task(s): levelground, stairsramps (conversion is signal-identical; details in Conversion above).

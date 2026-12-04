@@ -1,0 +1,33 @@
+{
+  "Name": "High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Hristo Dimitrov",
+    "Anthony M. J. Bull",
+    "Dario Farina"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "The experimental evaluations were approved by the research ethics committee at Imperial College London (21IC6941) and were conducted according to the declaration of Helsinki. Written informed consent was provided to all participants prior to their participation."
+  ],
+  "ReferencesAndLinks": [
+    "https://figshare.com/articles/dataset/22227337",
+    "https://doi.org/10.1038/s41597-023-02679-x"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/articles/dataset/22227337",
+      "DOI": "10.6084/m9.figshare.22227337"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

@@ -1,0 +1,32 @@
+{
+  "sex": {
+    "Description": "Participant sex",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "age": {
+    "Description": "Participant age",
+    "Units": "years"
+  },
+  "weight_kg": {
+    "Description": "Body weight",
+    "Units": "kg"
+  },
+  "height_cm": {
+    "Description": "Standing height",
+    "Units": "cm"
+  },
+  "imu_dist_knee_cm": {
+    "Description": "Distance from IMU to knee lateral condyle",
+    "Units": "cm"
+  },
+  "imu_dist_ankle_cm": {
+    "Description": "Distance from IMU to ankle lateral malleolus",
+    "Units": "cm"
+  },
+  "recordings": {
+    "Description": "Number of locomotion SensorData recordings"
+  }
+}

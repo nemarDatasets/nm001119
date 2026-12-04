@@ -1,0 +1,22 @@
+{
+  "TaskName": "levelground",
+  "Manufacturer": "OT Bioelettronica",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 2000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 151.6565,
+  "RecordingType": "continuous",
+  "EMGReference": "Not specified in source metadata",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Custom 64-channel HDsEMG electrode grid (OT Bioelettronica / Kapton substrate) placed unilaterally on the right lower leg right below the fibular head (gastrocnemius & fibularis longus), plus 6-axis ICM-20602 IMU over tibia center; EMG scaled by 286 nV/LSB (2.86e-7 V/LSB).",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 64,
+  "MiscChannelCount": 6,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "Sessantaquattro",
+  "InstitutionName": "Imperial College London",
+  "TaskDescription": "Level-ground locomotion tasks (walking at slow/self-selected/fast speed, stand-to-walk, sit-to-stand-to-walk, sidestepping) with 64-ch lower-leg HDsEMG + 6-axis tibial IMU at 2000 Hz."
+}

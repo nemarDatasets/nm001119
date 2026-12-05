@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities",
+  "description": "This dataset provides high-density surface electromyography (HD-EMG), inertial measurement unit (IMU), kinetic, and kinematic recordings from 10 participants performing a range of locomotion activities, including level-ground walking and stair and ramp navigation. It is a signal-identical BIDS conversion of the original figshare release, intended to support research on human movement, biomechanics, and neuromuscular control.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Hristo Dimitrov": {
       "orcid": "0000-0003-1139-1003"
@@ -12,6 +16,31 @@
       "orcid": "0000-0002-7883-2697"
     }
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "high-density EMG"
+    },
+    {
+      "term": "IMU"
+    },
+    {
+      "term": "kinematics"
+    },
+    {
+      "term": "kinetics"
+    },
+    {
+      "term": "locomotion"
+    },
+    {
+      "term": "stairs and ramps"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.22227337",
@@ -39,14 +68,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "2.41 GB (22 files)"
   ],
@@ -58,33 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A multimodal dataset of high-density surface electromyography (EMG), inertial measurement unit (IMU), kinetic, and kinematic recordings from 10 participants performing a range of locomotion activities. Tasks include level-ground walking and stair and ramp navigation. This BIDS conversion is signal-identical to the original figshare release and is intended to support research on human locomotion and neuromechanics.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "high-density EMG"
-    },
-    {
-      "term": "IMU"
-    },
-    {
-      "term": "kinematics"
-    },
-    {
-      "term": "kinetics"
-    },
-    {
-      "term": "Locomotion",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008124"
-    },
-    {
-      "term": "stairs and ramps"
-    }
-  ],
-  "source_hash": "b7d8f0ca1533b1d0a0b03c8a9085288292198240855db8db437a37d56bac0e22"
+  "source_hash": "b14de017fd4b2c2491e0f5f065a4d8a65ba7563be9f629ce5b8f9b201efd9581"
 }

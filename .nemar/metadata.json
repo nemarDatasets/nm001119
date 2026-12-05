@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities",
-  "description": "This dataset provides high-density surface electromyography (HD-EMG), inertial measurement unit (IMU), kinetic, and kinematic recordings from 10 participants performing a range of locomotion activities, including level-ground walking and stair and ramp navigation. It is a signal-identical BIDS conversion of the original figshare release, intended to support research on human movement, biomechanics, and neuromuscular control.",
+  "description": "A multimodal dataset of human locomotion containing high-density surface electromyography (EMG), inertial measurement unit (IMU), kinetic, and kinematic recordings from 10 participants. Tasks include level-ground walking and stair and ramp locomotion. This is a signal-identical BIDS conversion of the original figshare release.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,7 +35,9 @@
       "term": "kinetics"
     },
     {
-      "term": "locomotion"
+      "term": "Locomotion",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008124"
     },
     {
       "term": "stairs and ramps"
@@ -66,6 +68,11 @@
       "identifier": "10.21105/joss.01896",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.22227337.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -84,5 +91,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b14de017fd4b2c2491e0f5f065a4d8a65ba7563be9f629ce5b8f9b201efd9581"
+  "methods_description": "Recordings were collected from participants performing level-ground and stairs/ramps locomotion tasks, combining high-density EMG with IMU, kinetic, and kinematic measurements. Written informed consent was obtained under approval from the research ethics committee at Imperial College London. The data were converted to BIDS with MNE-BIDS without altering signal values.",
+  "source_hash": "47c617fa5f051fb479545c2996dfe8b5dfdc03f12ed16e509edeafcbfd76e69f"
 }

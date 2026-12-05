@@ -1,3 +1,7 @@
+1.0.2 2026-12-05
+  - release re-verified against the validator, identifier screen and licence check; no content change.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-04
   - inserted README H1 title matching dataset Name.
   - normalized SourceDatasets DOI to bare identifier.

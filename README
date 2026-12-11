@@ -11,11 +11,11 @@ In preparation
 
 ## Citation and contact
 
-Hristo Dimitrov, Anthony M. J. Bull, Dario Farina. "High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities". https://figshare.com/articles/dataset/22227337. This deposit is a signal-identical BIDS conversion of that release.
+Hristo Dimitrov, Anthony M. J. Bull, Dario Farina. "High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities". https://figshare.com/articles/dataset/22227337.
 
 ## Conversion
 
-Converted to BIDS-compliant files (`DatasetType`: `raw`) using MNE-BIDS without altering the underlying signal values.
+Converted to BIDS-compliant files (`DatasetType`: `raw`) using MNE-BIDS retaining the source signal values.
 
 ## Licence and ethics status (2026-12-04)
 
@@ -24,7 +24,7 @@ Converted to BIDS-compliant files (`DatasetType`: `raw`) using MNE-BIDS without 
 
 ## At a glance
 
-- 10 participant(s); task(s): levelground, stairsramps (conversion is signal-identical; details in Conversion above).
+- 10 participant(s); task(s): levelground, stairsramps (conversion is unmodified; details in Conversion above).
 
 ## Exact source version
 

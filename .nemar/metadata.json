@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities",
-  "description": "This dataset provides high-density electromyography (EMG), inertial measurement unit (IMU), kinetic, and kinematic recordings from 10 participants performing a range of locomotion activities, including level-ground walking and stair and ramp navigation. It is a BIDS conversion of the original figshare release and is intended to support research on human movement, muscle activation, and biomechanics.",
-  "methods_description": "Participants performed level-ground and stairs/ramps locomotion tasks while high-density EMG, IMU, kinetic, and kinematic signals were recorded. The data were converted to BIDS using MNE-BIDS without altering the signal values. Ethics approval was obtained from the research ethics committee at Imperial College London, and all participants gave written informed consent.",
+  "description": "A multimodal dataset of human locomotion containing high-density surface electromyography (EMG), inertial measurement unit (IMU), kinetic, and kinematic recordings. Ten participants performed level-ground walking and stair and ramp locomotion tasks. The data are a signal-identical BIDS conversion of the original figshare release and support research on biomechanics, motor control, and locomotion analysis.",
+  "methods_description": "Participants performed level-ground and stairs/ramps locomotion tasks while high-density EMG, IMU, kinetic, and kinematic data were recorded. Written informed consent was obtained and the study was approved by the Imperial College London research ethics committee. The source data were converted to BIDS with MNE-BIDS without altering signal values.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,21 +19,12 @@
   },
   "keywords": [
     {
+      "term": "High-density EMG"
+    },
+    {
       "term": "Electromyography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "high-density EMG"
-    },
-    {
-      "term": "IMU"
-    },
-    {
-      "term": "kinematics"
-    },
-    {
-      "term": "kinetics"
     },
     {
       "term": "Locomotion",
@@ -41,7 +32,18 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D008124"
     },
     {
-      "term": "gait"
+      "term": "Inertial measurement unit"
+    },
+    {
+      "term": "Kinematics"
+    },
+    {
+      "term": "Kinetics"
+    },
+    {
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
     }
   ],
   "related_identifiers": [
@@ -92,5 +94,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5aa1735f6bd9eff527b52d19602f6d59891e766fb9a7141379b68c0f2c62ff7c"
+  "source_hash": "64822bc61b598edc4491c9648cc14f1a2e8056f38a94b9816ab03bfd93e73fcb"
 }

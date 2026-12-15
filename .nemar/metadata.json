@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities",
-  "description": "This dataset provides multimodal recordings of human locomotion, including high-density electromyography (EMG), inertial measurement unit (IMU), kinetic, and kinematic data. Ten participants performed level-ground walking and stair and ramp locomotion tasks. The data were converted to BIDS from the original figshare deposit and support research on biomechanics, neuromuscular control, and locomotion modeling.",
-  "methods_description": "Recordings were collected from 10 participants during level-ground and stairs/ramps locomotion tasks, with ethics approval from Imperial College London and written informed consent. The source figshare data were converted to BIDS using MNE-BIDS, retaining the original signal values.",
+  "title": "High-density EMG, IMU, Kinetic, and Kinematic Open-Source Dataset",
+  "description": "This dataset provides high-density electromyography (HD-EMG), inertial measurement unit (IMU), kinetic, and kinematic recordings from 10 participants performing a range of locomotion activities. Tasks include level-ground walking and stair and ramp navigation. The data are intended to support research on human movement, neuromechanics, and biomechanical modelling, and have been converted to BIDS from the original figshare deposit.",
+  "methods_description": "Participants performed locomotion tasks (level-ground walking, stairs and ramps) while high-density EMG, IMU, kinetic, and kinematic signals were recorded. Written informed consent was obtained and the study was approved by the research ethics committee at Imperial College London. The data were converted to BIDS using MNE-BIDS with the source signal values retained.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -90,5 +90,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "06dacf5a34e64189efc37b4d77a292f52fe53b835f963c026b32158d68fcf6a7"
+  "source_hash": "8b347b5ad8243cf5b9bc4c84989eab156421b2fd1171e5fb6127febda2d54569"
 }

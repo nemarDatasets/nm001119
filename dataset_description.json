@@ -1,5 +1,5 @@
 {
-  "Name": "High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities",
+  "Name": "High-density EMG, IMU, Kinetic, and Kinematic Open-Source Dataset",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "Authors": [

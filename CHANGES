@@ -1,3 +1,6 @@
+1.0.7 2026-12-15
+  - Align README H1 title with dataset_description.json Name.
+
 1.0.6	2026-12-15
   - Verified clean committed screen, pinned SourceDatasets Version, added .gitattributes and LICENSE.
   - Version set to 1.0.6 (was 1.0.5).

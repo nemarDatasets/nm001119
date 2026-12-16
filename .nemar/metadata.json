@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density EMG, IMU, Kinetic, and Kinematic Open-Source Dataset",
-  "description": "This dataset provides high-density electromyography (EMG), inertial measurement unit (IMU), kinetic, and kinematic recordings from 10 participants performing a range of locomotion activities. The tasks include level-ground walking and stair and ramp navigation. The data were converted to BIDS from the original figshare release and are intended for studying neuromuscular control and biomechanics during locomotion.",
-  "methods_description": "Participants performed level-ground and stairs/ramps locomotion tasks while high-density EMG, IMU, kinetic, and kinematic signals were recorded. The source data were converted to BIDS with MNE-BIDS, keeping the original signal values.",
+  "description": "This dataset provides high-density electromyography (EMG), inertial measurement unit (IMU), kinetic, and kinematic recordings from 10 participants performing a range of locomotion activities. The tasks include level-ground walking and stair and ramp navigation. The data were converted to BIDS from the original figshare deposit and are intended for studying neuromuscular control and biomechanics during locomotion.",
+  "methods_description": "Participants performed level-ground and stairs/ramps locomotion tasks while high-density EMG, IMU, kinetic and kinematic signals were recorded. Written informed consent was obtained and the study was approved by the Imperial College London research ethics committee. The source data were converted to BIDS using MNE-BIDS with signal values unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,12 +19,12 @@
   },
   "keywords": [
     {
-      "term": "high-density EMG"
-    },
-    {
       "term": "Electromyography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "high-density EMG"
     },
     {
       "term": "IMU"
@@ -36,12 +36,12 @@
       "term": "kinetics"
     },
     {
-      "term": "locomotion"
+      "term": "Locomotion",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008124"
     },
     {
-      "term": "Gait",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+      "term": "gait"
     }
   ],
   "related_identifiers": [
@@ -92,5 +92,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1895cb9c663ce0cc22eb4741b1df8b82a6224cf8adeb31239034390995ad649b"
+  "source_hash": "f620a0b61d6bf5f23a174d1b9b291f6cd7db634b13ba59bf60d301c06fc3fad0"
 }

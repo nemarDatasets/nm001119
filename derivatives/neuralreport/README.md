@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities`.
+Automated signal quality and feasibility summary for `High-density EMG, IMU, Kinetic, and Kinematic Open-Source Dataset`.
 
 - **QC Status**: PASSED
 - **Modality**: EMG

@@ -1,8 +1,8 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-04T04:30:06+00:00",
-  "dataset_id": "bids",
-  "dataset_title": "High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities",
+  "generated_at": "2026-12-17T16:36:37+00:00",
+  "dataset_id": "nm001119",
+  "dataset_title": "High-density EMG, IMU, Kinetic, and Kinematic Open-Source Dataset",
   "modality": "emg",
   "wrapper_class": "BidsEmg",
   "tier": "light",
@@ -206,7 +206,7 @@
       "study": "BidsEmg",
       "task": "Other",
       "device": "EMG",
-      "report": "bidsemg/bidsemg_light_20261204T042834Z_validation.html",
+      "report": "bidsemg/bidsemg_light_20261217T163632Z_validation.html",
       "snapshot_key": "bidsemg_light",
       "figures": {},
       "primary": null,
@@ -224,30 +224,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "0d06b0ae783ee461",
+      "cache_root": "2fd930906ed6fddc",
       "complete": true
     },
-    "generated_at": "2026-12-04T04:28:34+00:00",
-    "invocation_id": "6a9bf25bb704437abb41b5f72b87b2a0",
+    "generated_at": "2026-12-17T16:36:32+00:00",
+    "invocation_id": "2539c67919cf4e26922b6275f6d2bbbd",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00024132058024406433,
-        "overview": 0.0007568970322608948,
-        "data_volume": 0.0019486621022224426,
-        "study_overview": 8.046629831194878,
-        "sensor3d": 0.00024399161338806152,
-        "events": 0.043922409415245056,
-        "evoked": 5.248934030532837e-06,
-        "decoding": 3.3974647521972656e-06,
-        "drop_grid": 9.287148714065552e-06,
-        "encoding": 3.602355718612671e-06,
-        "connectivity": 4.027038812637329e-06,
-        "config": 0.21056292951107025,
-        "runtime": 0.00019092485308647156
+        "verdict": 0.00027304887771606445,
+        "overview": 0.000782012939453125,
+        "data_volume": 0.002041444182395935,
+        "study_overview": 0.24637745320796967,
+        "sensor3d": 0.00012277066707611084,
+        "events": 0.011292651295661926,
+        "evoked": 3.874301910400391e-06,
+        "decoding": 2.8461217880249023e-06,
+        "drop_grid": 2.9355287551879883e-06,
+        "encoding": 2.8908252716064453e-06,
+        "connectivity": 2.5033950805664062e-06,
+        "config": 0.0044669508934021,
+        "runtime": 0.00011865794658660889
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -255,7 +255,7 @@
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-04T04:28:34+00:00",
+      "recorded_at": "2026-12-17T16:36:32+00:00",
       "context": {
         "study": "BidsEmg",
         "task": null,
@@ -263,19 +263,19 @@
         "cluster": "inline",
         "analysis": "ccecfeee5b705b8e069d7a6ae7b9e477d4d43420b67cc967b8536a2e171b0665"
       },
-      "total_s": 15.711606170982122,
-      "accounted_s": 10.282331619411707,
-      "overhead_s": 5.4292745515704155,
+      "total_s": 0.8592163175344467,
+      "accounted_s": 0.7499928176403046,
+      "overhead_s": 0.10922349989414215,
       "phases": {
-        "events loading (Study.run)": 1.0590373910963535,
-        "events url map": 0.4017942473292351,
-        "figures build": 0.001638997346162796,
-        "verdict": 0.0005009956657886505,
-        "report + figures": 8.819359987974167
+        "events loading (Study.run)": 0.41852520406246185,
+        "events url map": 0.009946361184120178,
+        "figures build": 0.000891372561454773,
+        "verdict": 0.00020745396614074707,
+        "report + figures": 0.320422425866127
       },
       "steps": {}
     },
-    "single_file_report": "bidsemg/bidsemg_light_20261204T042834Z_validation.single.html"
+    "single_file_report": "bidsemg/bidsemg_light_20261217T163632Z_validation.single.html"
   },
   "failures": []
 }

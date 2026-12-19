@@ -29,3 +29,6 @@ Converted to BIDS-compliant files (`DatasetType`: `raw`) using MNE-BIDS retainin
 ## Exact source version
 
 Converted from Figshare article 22227337, version 2 (DOI 10.6084/m9.figshare.22227337.v2, https://doi.org/10.6084/m9.figshare.22227337.v2); the downloaded source files match version 2 (P01.zip is 252,108,693 bytes in version 2 and 252,030,427 bytes in version 1; the download also holds the version-2-only files EMG_Array_CAD_File.DXF and the MATLAB scripts).
+
+## Release Scope Note
+This NEMAR BIDS release contains only the converted EMG recordings and auxiliary channels across 10 subjects. Separate kinetic and kinematic data from the broader Figshare source were not converted into this BIDS release.

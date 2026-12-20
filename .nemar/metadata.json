@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density EMG, IMU, Kinetic, and Kinematic Open-Source Dataset",
-  "description": "This dataset provides high-density electromyography (EMG), inertial measurement unit (IMU), kinetic, and kinematic recordings collected during comprehensive locomotion activities, including level-ground walking and stair and ramp traversal. This BIDS release contains the converted EMG recordings and auxiliary channels from 10 participants. The data support research on human locomotion, neuromuscular control, and biomechanics.",
-  "methods_description": "Participants performed locomotion tasks (level ground and stairs/ramps) while high-density EMG and auxiliary channels were recorded. The source data were converted to BIDS using MNE-BIDS with the original signal values retained. Ethics approval was obtained from the research ethics committee at Imperial College London, and all participants gave written informed consent.",
+  "description": "A BIDS-formatted release of high-density surface EMG recordings with auxiliary channels from 10 participants performing comprehensive locomotion activities, including level-ground walking and stair and ramp tasks. The source dataset also includes IMU, kinetic, and kinematic data, but only the converted EMG recordings are included in this release. The data support research on locomotion biomechanics and neuromuscular control.",
+  "methods_description": "Surface EMG was recorded at 2000 Hz during level-ground and stairs/ramps locomotion tasks. The source recordings were converted to BIDS with MNE-BIDS, keeping the original signal values. Experimental procedures were approved by the Imperial College London research ethics committee, and all participants gave written informed consent.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,24 +27,19 @@
       "term": "high-density EMG"
     },
     {
+      "term": "locomotion"
+    },
+    {
       "term": "inertial measurement unit"
-    },
-    {
-      "term": "Locomotion",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008124"
-    },
-    {
-      "term": "Biomechanical Phenomena",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001696"
     },
     {
       "term": "kinematics"
     },
     {
       "term": "kinetics"
+    },
+    {
+      "term": "stairs and ramps"
     }
   ],
   "related_identifiers": [
@@ -95,5 +90,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "85a5aaf138dfd0044be3cb4d30fa40bdf61e0f70726af5053a011083e7aa17f6"
+  "source_hash": "600a2ac2e5257f0abc33b982868f133b1fa71e0142b2dd98cd6cfbe6d1487d34"
 }

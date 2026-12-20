@@ -32,3 +32,12 @@ Converted from Figshare article 22227337, version 2 (DOI 10.6084/m9.figshare.222
 
 ## Release Scope Note
 This NEMAR BIDS release contains only the converted EMG recordings and auxiliary channels across 10 subjects. Separate kinetic and kinematic data from the broader Figshare source were not converted into this BIDS release.
+
+
+## Recording Setup
+Surface EMG recordings were acquired at 2000.0 Hz.
+
+## File Organization / BIDS Directory Layout
+- : BIDS dataset metadata
+- : Subject metadata
+- : Per-subject EMG recordings (), sidecar metadata (), channel tables (), and event tables () across 20 recordings total.

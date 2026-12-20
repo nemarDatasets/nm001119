@@ -7,8 +7,6 @@ References
 ----------
 Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896).https://doi.org/10.21105/joss.01896
 
-In preparation
-
 ## Citation and contact
 
 Hristo Dimitrov, Anthony M. J. Bull, Dario Farina. "High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities". https://figshare.com/articles/dataset/22227337.
@@ -24,20 +22,27 @@ Converted to BIDS-compliant files (`DatasetType`: `raw`) using MNE-BIDS retainin
 
 ## At a glance
 
-- 10 participant(s); task(s): levelground, stairsramps (conversion is unmodified; details in Conversion above).
+- 10 subjects (`sub-01` through `sub-10`), 0 sessions (there is no `ses-*` directory level), and 20 recordings: `task-levelground` and `task-stairsramps`, two recordings per subject.
+- Total recording duration is 1.7075 hours. Every recording is sampled at 2000.0 Hz and has 70 channels: 64 EMG channels with units `V` and 6 auxiliary tibial-IMU channels represented as `MISC` with units `n/a` in the channel tables.
 
 ## Exact source version
 
 Converted from Figshare article 22227337, version 2 (DOI 10.6084/m9.figshare.22227337.v2, https://doi.org/10.6084/m9.figshare.22227337.v2); the downloaded source files match version 2 (P01.zip is 252,108,693 bytes in version 2 and 252,030,427 bytes in version 1; the download also holds the version-2-only files EMG_Array_CAD_File.DXF and the MATLAB scripts).
 
 ## Release Scope Note
-This NEMAR BIDS release contains only the converted EMG recordings and auxiliary channels across 10 subjects. Separate kinetic and kinematic data from the broader Figshare source were not converted into this BIDS release.
+This NEMAR BIDS-EMG+IMU release contains the converted EMG recordings and auxiliary tibial-IMU channels for `sub-01` through `sub-10`: 20 recordings total, with no session level. The separate kinetic and kinematic data in the broader Figshare source (10.6084/m9.figshare.22227337.v2) were not converted into this release; this repository contains no converted kinetic or kinematic files or channels.
 
 
 ## Recording Setup
 Surface EMG recordings were acquired at 2000.0 Hz.
 
 ## File Organization / BIDS Directory Layout
-- : BIDS dataset metadata
-- : Subject metadata
-- : Per-subject EMG recordings (), sidecar metadata (), channel tables (), and event tables () across 20 recordings total.
+- `LICENSE`: Official NEMAR CC-BY-4.0 license text.
+- `dataset_description.json`: Dataset-level BIDS metadata and source/version information.
+- `README.md`: Dataset description, scope, conversion notes, and directory layout.
+- `CHANGES`: Release history.
+- `participants.tsv`: Participant-level metadata.
+- `participants.json`: Definitions and units for `participants.tsv` columns.
+- `events.json`: Event-column descriptions shared by the recording event tables.
+- `derivatives/neuralreport/`: NeuralReport derivative containing `README.md`, `dataset_description.json`, `report.html`, and `summary.json`.
+- `sub-01/` through `sub-10/`: Subject directories, each containing an `emg/` directory with `*_emg.bdf`, `*_emg.json`, `*_channels.tsv`, and `*_events.tsv` for the two recordings.

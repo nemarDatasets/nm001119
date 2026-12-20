@@ -1,3 +1,7 @@
+1.0.11	2026-12-20
+  - Corrected README.md release scope, exact on-disk BIDS layout, and identifier-screening/annotations note.
+  - Bumped dataset_description.json Version to 1.0.11.
+
 1.0.10	2026-12-20
   - Added the official NEMAR CC-BY-4.0 LICENSE file.
   - Updated README.md with the release scope, exact recording/channel counts and units, sampling rate, and verified on-disk BIDS directory layout; removed the dangling reference boilerplate.

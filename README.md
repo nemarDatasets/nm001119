@@ -2,7 +2,7 @@
 
 ## What this dataset is
 
-BIDS (raw) neurophysiology dataset: High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities. This deposit contains 10 participant(s); task(s): levelground, stairsramps. Source record: https://figshare.com/articles/dataset/22227337.
+BIDS (raw) dataset containing only the 20 converted high-density EMG and auxiliary tibial-IMU recordings (20 `.bdf` files across 10 participants, tasks `levelground` and `stairsramps`); the separate kinetic and kinematic data in the upstream Figshare record 10.6084/m9.figshare.22227337.v2 are not converted in this release.
 References
 ----------
 Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896).https://doi.org/10.21105/joss.01896
@@ -37,6 +37,7 @@ This NEMAR BIDS-EMG+IMU release contains the converted EMG recordings and auxili
 Surface EMG recordings were acquired at 2000.0 Hz.
 
 ## File Organization / BIDS Directory Layout
+- `.bidsignore`: BIDS validator ignore rules for `derivatives/`, `.nemar/`, `.github/`, and standard non-BIDS ignore patterns.
 - `LICENSE`: Official NEMAR CC-BY-4.0 license text.
 - `dataset_description.json`: Dataset-level BIDS metadata and source/version information.
 - `README.md`: Dataset description, scope, conversion notes, and directory layout.
@@ -44,5 +45,10 @@ Surface EMG recordings were acquired at 2000.0 Hz.
 - `participants.tsv`: Participant-level metadata.
 - `participants.json`: Definitions and units for `participants.tsv` columns.
 - `events.json`: Event-column descriptions shared by the recording event tables.
-- `derivatives/neuralreport/`: NeuralReport derivative containing `README.md`, `dataset_description.json`, `report.html`, and `summary.json`.
-- `sub-01/` through `sub-10/`: Subject directories, each containing an `emg/` directory with `*_emg.bdf`, `*_emg.json`, `*_channels.tsv`, and `*_events.tsv` for the two recordings.
+- `derivatives/neuralreport/`: NeuralReport derivative containing exactly `README.md`, `dataset_description.json`, `report.html`, and `summary.json`.
+- `sub-01/` through `sub-10/`: Each subject directory contains `sub-##_scans.tsv` (with `acq_time = n/a`) and `emg/` containing, for both `task-levelground` and `task-stairsramps`, `*_emg.bdf`, `*_emg.json`, `*_channels.tsv`, `*_events.json`, and `*_events.tsv`.
+- Repository support files: `.gitattributes`, `.gitignore`, `.nemar/metadata.json`, and `.github/workflows/{bids-validation.yml, pr-merge.yml, version-check.yml}`.
+
+## Identifier screening and annotations note
+
+The server-side identifier screen on commit `a5a7f81eb605` returned `INCOMPLETE` (`EDF/BDF 0 of 20. Partially read: 20`; `annotations-budget`, `edf-headers-unread`) on the 20 unmodified upstream Figshare `22227337.v2` BDF recordings. Those recordings remain unchanged locally as git-annex pointers. The exported `sub-*/sub-*_scans.tsv` tables contain `acq_time = n/a`. The `levelground` `sub-*/emg/*_events.tsv` and `*_events.json` files record discrete locomotion state marker codes `1`–`7`: `LW`, `LW/SS`, `LW/STAND`, `SIT`, `SIT/STAND`, `STAND`, and `STAND/LW`; the `stairsramps` sidecars likewise record discrete locomotion-state markers and document additional task-specific levels. This note does not claim that BDF internal binary annotations were locally decrypted or re-screened.

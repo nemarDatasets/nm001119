@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density EMG, IMU, Kinetic, and Kinematic Open-Source Dataset",
-  "description": "This dataset contains high-density surface electromyography (64 channels, 2000 Hz) and auxiliary tibial IMU recordings from 10 participants performing locomotion activities, including level-ground walking and stair and ramp navigation. It is a BIDS conversion of a Figshare release that also includes kinetic and kinematic data, which are not part of this converted release. The data support research on lower-limb muscle activity and locomotion biomechanics.",
-  "methods_description": "Surface EMG was recorded with a 64-channel high-density array at 2000 Hz, together with six auxiliary tibial IMU channels. Each participant completed two recordings, a level-ground task and a stairs/ramps task. The data were converted to BIDS (BDF format) with MNE-BIDS.",
+  "description": "This dataset provides BIDS-formatted high-density surface electromyography (EMG) recordings with auxiliary tibial inertial measurement unit (IMU) channels from 10 participants performing locomotion activities. Recordings cover level-ground walking and stairs/ramps tasks, sampled at 2000 Hz with 64 EMG channels and 6 IMU channels. It is a converted subset of the original Figshare release, and the kinetic and kinematic data are not included.",
+  "methods_description": "Surface EMG was recorded at 2000 Hz using 64 high-density EMG channels plus 6 auxiliary tibial-IMU channels, stored as BDF files. Event markers encode discrete locomotion states. The source recordings were converted to BIDS with MNE-BIDS, retaining the original signal values.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,16 +27,16 @@
       "term": "high-density EMG"
     },
     {
-      "term": "IMU"
+      "term": "inertial measurement unit"
     },
     {
       "term": "locomotion"
     },
     {
-      "term": "gait"
+      "term": "stairs and ramps"
     },
     {
-      "term": "stairs and ramps"
+      "term": "gait"
     }
   ],
   "related_identifiers": [
@@ -87,5 +87,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2e6bf6cf4ee6a383aed331f2ed0fc3130d8edf2f314478c20059cd5ad442c566"
+  "source_hash": "0415c4dfbc428ca433c34a662561335cc2b1e94510f8e4da1b8ec68f65ca4bf7"
 }

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density EMG, IMU, Kinetic, and Kinematic Open-Source Dataset",
-  "description": "This dataset provides BIDS-formatted high-density surface electromyography (EMG) recordings with auxiliary tibial inertial measurement unit (IMU) channels from 10 participants performing locomotion activities. Recordings cover level-ground walking and stairs/ramps tasks, sampled at 2000 Hz with 64 EMG channels and 6 IMU channels. It is a converted subset of the original Figshare release, and the kinetic and kinematic data are not included.",
-  "methods_description": "Surface EMG was recorded at 2000 Hz using 64 high-density EMG channels plus 6 auxiliary tibial-IMU channels, stored as BDF files. Event markers encode discrete locomotion states. The source recordings were converted to BIDS with MNE-BIDS, retaining the original signal values.",
+  "description": "This dataset provides high-density surface EMG recordings (64 channels) together with auxiliary tibial IMU channels from 10 participants performing locomotion activities, including level-ground walking and stair and ramp navigation. The BIDS release converts the 20 EMG/IMU recordings sampled at 2000 Hz from the original Figshare deposit. The kinetic and kinematic data in the source record are not included in this conversion.",
+  "methods_description": "Surface high-density EMG (64 channels) and tibial IMU signals were recorded at 2000 Hz during level-ground and stairs/ramps tasks, with discrete locomotion-state event markers. Source BDF recordings were converted to BIDS using MNE-BIDS. Participants gave written informed consent under approval from the Imperial College London research ethics committee.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,13 +30,17 @@
       "term": "inertial measurement unit"
     },
     {
-      "term": "locomotion"
+      "term": "Locomotion",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008124"
     },
     {
       "term": "stairs and ramps"
     },
     {
-      "term": "gait"
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
     }
   ],
   "related_identifiers": [
@@ -87,5 +91,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0415c4dfbc428ca433c34a662561335cc2b1e94510f8e4da1b8ec68f65ca4bf7"
+  "source_hash": "a19e3be6e9ff6601b85afd0d362d598356406efec139339c20534fa4cdfaa454"
 }

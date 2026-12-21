@@ -1,3 +1,6 @@
+1.0.12	2026-12-21
+  - Standardized event numeric value codes (1..18) consistently across all *_events.tsv, *_events.json, and root events.json files; bumped Version to 1.0.12.
+
 1.0.11	2026-12-20
   - Corrected README.md release scope, exact on-disk BIDS layout, and identifier-screening/annotations note.
   - Bumped dataset_description.json Version to 1.0.11.

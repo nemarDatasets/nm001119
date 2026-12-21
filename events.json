@@ -15,7 +15,29 @@
   },
   "value": {
     "Description": "The event code (also known as trigger code or event ID) associated with the event.",
-    "LongName": "Event marker value"
+    "LongName": "Event marker value",
+    "Levels": {
+      "1": "LW",
+      "2": "LW/RA",
+      "3": "LW/RD",
+      "4": "LW/SS",
+      "5": "LW/STA",
+      "6": "LW/STAND",
+      "7": "LW/STD",
+      "8": "RA",
+      "9": "RA/LW",
+      "10": "RD",
+      "11": "RD/LW",
+      "12": "SIT",
+      "13": "SIT/STAND",
+      "14": "SS",
+      "15": "STA",
+      "16": "STA/LW",
+      "17": "STAND",
+      "18": "STAND/LW",
+      "19": "STD",
+      "20": "STD/LW"
+    }
   },
   "trial_type": {
     "Description": "The type, category, or name of the event.",

@@ -2,53 +2,63 @@
 
 ## What this dataset is
 
-BIDS (raw) dataset containing only the 20 converted high-density EMG and auxiliary tibial-IMU recordings (20 `.bdf` files across 10 participants, tasks `levelground` and `stairsramps`); the separate kinetic and kinematic data in the upstream Figshare record 10.6084/m9.figshare.22227337.v2 are not converted in this release.
-References
-----------
-Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896).https://doi.org/10.21105/joss.01896
+This is a partial BIDS conversion of the Figshare record of the same title. It contains 20 high-density surface EMG recordings with tibial IMU channels, from 10 participants walking on level ground, stairs and ramps. The kinetic and kinematic data named in the title are **not** in this release.
 
-## Citation and contact
+- 10 participants (`sub-01` to `sub-10`), no session level, 2 recordings each, 1.7075 hours in total.
+- `task-levelground`: level-ground walking, stand-to-walk, sit-to-stand-to-walk and sidestepping.
+- `task-stairsramps`: stair and ramp ascent and descent.
+- 70 channels per recording, all sampled at 2000 Hz.
 
-Hristo Dimitrov, Anthony M. J. Bull, Dario Farina. "High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities". https://figshare.com/articles/dataset/22227337.
+| Channels | BIDS type | Units | Content |
+|---|---|---|---|
+| `EMG_ch1` to `EMG_ch64` | EMG | V | 64-channel electrode grid on the right lower leg |
+| `IMU_ch1` to `IMU_ch6` | MISC | n/a | 6-axis IMU (3D acceleration and angular velocity) below the knee; units and axis order are not given here |
+
+## What was not converted
+
+The Figshare record also holds motion-capture marker positions, ground reaction forces, inverse kinematics and inverse dynamics, foot-event time stamps, segmented trials and example MATLAB scripts. None of these are in this repository. They are in the participant archives (`P01.zip` to `P10.zip`) at https://doi.org/10.6084/m9.figshare.22227337.v2.
+
+## Source
+
+- Dataset: Hristo Dimitrov, Anthony M. J. Bull, Dario Farina. "High-density EMG, IMU, Kinetic, and Kinematic Open-Source Dataset". Figshare, version 2. URL: https://doi.org/10.6084/m9.figshare.22227337.v2 (DOI 10.6084/m9.figshare.22227337.v2).
+- Article: "High-density EMG, IMU, kinetic, and kinematic open-source data for comprehensive locomotion activities", Scientific Data, 2023. https://doi.org/10.1038/s41597-023-02679-x
 
 ## Conversion
 
-Converted to BIDS-compliant files (`DatasetType`: `raw`) using MNE-BIDS retaining the source signal values.
+The source provides the raw EMG and IMU signals as MATLAB `SensorData` files, one for level ground and one for stairs and ramps per participant. They were written to BDF with MNE-BIDS 0.20.0, with EMG scaled by 286 nV per least significant bit, the factor given in the article. BDF stores whole one-second records, so each file is padded to the next full second; `RecordingDuration` in each `*_emg.json` gives the time of the last source sample, and a `BAD_ACQ_SKIP` annotation in each BDF is not repeated in `*_events.tsv`.
 
-## Licence and ethics status (2026-12-04)
+## Recording setup
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The experimental evaluations were approved by the research ethics committee at Imperial College London (21IC6941) and were conducted according to the declaration of Helsinki. Written informed consent was provided to all participants prior to their participation.
+EMG was acquired with a Sessantaquattro amplifier (OT Bioelettronica) and a custom 64-channel grid; the IMU was an ICM-20602 (TDK). The Figshare record describes the EMG as bipolar.
 
-## At a glance
+Five EMG channels hold a constant value for a whole recording, in the source files as well, and are marked `bad` in `*_channels.tsv`: `EMG_ch34` in `sub-04` `task-levelground`, and `EMG_ch61` to `EMG_ch64` in `sub-05` `task-stairsramps`.
 
-- 10 subjects (`sub-01` through `sub-10`), 0 sessions (there is no `ses-*` directory level), and 20 recordings: `task-levelground` and `task-stairsramps`, two recordings per subject.
-- Total recording duration is 1.7075 hours. Every recording is sampled at 2000.0 Hz and has 70 channels: 64 EMG channels with units `V` and 6 auxiliary tibial-IMU channels represented as `MISC` with units `n/a` in the channel tables.
+## Events
 
-## Exact source version
+The `*_events.tsv` files hold 3796 locomotion-state events. `trial_type` keeps the source label and `value` is its numeric code (listed in `events.json`). A label such as `LW/RA` marks a transition from the first state to the second. The article does not define the abbreviations; the readings below are inferred from the activities it describes.
 
-Converted from Figshare article 22227337, version 2 (DOI 10.6084/m9.figshare.22227337.v2, https://doi.org/10.6084/m9.figshare.22227337.v2); the downloaded source files match version 2 (P01.zip is 252,108,693 bytes in version 2 and 252,030,427 bytes in version 1; the download also holds the version-2-only files EMG_Array_CAD_File.DXF and the MATLAB scripts).
+| Label | Reading | Label | Reading |
+|---|---|---|---|
+| `LW` | level walking | `STA` | stair ascent |
+| `SS` | sidestepping | `STD` | stair descent |
+| `SIT` | sitting | `RA` | ramp ascent |
+| `STAND` | standing | `RD` | ramp descent |
 
-## Release Scope Note
-This NEMAR BIDS-EMG+IMU release contains the converted EMG recordings and auxiliary tibial-IMU channels for `sub-01` through `sub-10`: 20 recordings total, with no session level. The separate kinetic and kinematic data in the broader Figshare source (10.6084/m9.figshare.22227337.v2) were not converted into this release; this repository contains no converted kinetic or kinematic files or channels.
+## Ethics
 
+Quoted from the article: "The experimental evaluations were approved by the research ethics committee at Imperial College London (21IC6941) and were conducted according to the declaration of Helsinki. Each participant was briefed and provided with an information form to inform them of the procedure and potential risks before engaging in the experiment. Written informed consent was provided to all participants prior to their participation."
 
-## Recording Setup
-Surface EMG recordings were acquired at 2000.0 Hz.
+## Licence
 
-## File Organization / BIDS Directory Layout
-- `.bidsignore`: BIDS validator ignore rules for `derivatives/`, `.nemar/`, `.github/`, and standard non-BIDS ignore patterns.
-- `LICENSE`: Official NEMAR CC-BY-4.0 license text.
-- `dataset_description.json`: Dataset-level BIDS metadata and source/version information.
-- `README.md`: Dataset description, scope, conversion notes, and directory layout.
-- `CHANGES`: Release history.
-- `participants.tsv`: Participant-level metadata.
-- `participants.json`: Definitions and units for `participants.tsv` columns.
-- `events.json`: Event-column descriptions shared by the recording event tables.
-- `derivatives/neuralreport/`: NeuralReport derivative containing exactly `README.md`, `dataset_description.json`, `report.html`, and `summary.json`.
-- `sub-01/` through `sub-10/`: Each subject directory contains `sub-##_scans.tsv` (with `acq_time = n/a`) and `emg/` containing, for both `task-levelground` and `task-stairsramps`, `*_emg.bdf`, `*_emg.json`, `*_channels.tsv`, `*_events.json`, and `*_events.tsv`.
-- Repository support files: `.gitattributes`, `.gitignore`, `.nemar/metadata.json`, and `.github/workflows/{bids-validation.yml, pr-merge.yml, version-check.yml}`.
+CC-BY-4.0, matching the source record. The full text is in `LICENSE`.
 
-## Identifier screening and annotations note
+## Privacy
 
-The server-side identifier screen on commit `a5a7f81eb605` returned `INCOMPLETE` (`EDF/BDF 0 of 20. Partially read: 20`; `annotations-budget`, `edf-headers-unread`) on the 20 unmodified upstream Figshare `22227337.v2` BDF recordings. Those recordings remain unchanged locally as git-annex pointers. The exported `sub-*/sub-*_scans.tsv` tables contain `acq_time = n/a`. The `levelground` `sub-*/emg/*_events.tsv` and `*_events.json` files record discrete locomotion state marker codes `1`–`7`: `LW`, `LW/SS`, `LW/STAND`, `SIT`, `SIT/STAND`, `STAND`, and `STAND/LW`; the `stairsramps` sidecars likewise record discrete locomotion-state markers and document additional task-specific levels. This note does not claim that BDF internal binary annotations were locally decrypted or re-screened.
+All 20 BDF files were read in full (headers and every annotation). Patient and recording fields hold only `X` placeholders, the start date is the placeholder 01.01.85, and the annotations contain only the event labels above and `BAD_ACQ_SKIP`. The NEMAR identifier screen reported these files as incomplete because it reached its annotation read limit. `acq_time` is `n/a` in every `*_scans.tsv`. `participants.tsv` gives sex, age, weight, height and IMU placement distances.
+
+## File layout
+
+- `sub-XX/sub-XX_scans.tsv`
+- `sub-XX/emg/`: `*_emg.bdf`, `*_emg.json`, `*_channels.tsv`, `*_events.tsv` and `*_events.json` for each task
+- `participants.tsv`, `participants.json`, `events.json`, `dataset_description.json`, `CHANGES`, `LICENSE`
+- `derivatives/neuralreport/`: automated quality-control report

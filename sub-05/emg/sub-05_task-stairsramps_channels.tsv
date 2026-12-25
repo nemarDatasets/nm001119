@@ -59,10 +59,10 @@ EMG_ch57	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
 EMG_ch58	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
 EMG_ch59	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
 EMG_ch60	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
-EMG_ch61	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
-EMG_ch62	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
-EMG_ch63	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
-EMG_ch64	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+EMG_ch61	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	bad	constant value for the whole recording
+EMG_ch62	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	bad	constant value for the whole recording
+EMG_ch63	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	bad	constant value for the whole recording
+EMG_ch64	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	bad	constant value for the whole recording
 IMU_ch1	MISC	n/a	0.0	1000.0	Miscellaneous	2000.0	good	n/a
 IMU_ch2	MISC	n/a	0.0	1000.0	Miscellaneous	2000.0	good	n/a
 IMU_ch3	MISC	n/a	0.0	1000.0	Miscellaneous	2000.0	good	n/a

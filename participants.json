@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Unique participant label, sub-01 to sub-10"
+  },
   "sex": {
     "Description": "Participant sex",
     "Levels": {

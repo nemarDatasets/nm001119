@@ -32,7 +32,7 @@ EMG_ch30	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
 EMG_ch31	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
 EMG_ch32	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
 EMG_ch33	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
-EMG_ch34	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+EMG_ch34	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	bad	constant value for the whole recording
 EMG_ch35	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
 EMG_ch36	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
 EMG_ch37	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a

@@ -14,7 +14,7 @@
     "LongName": "Event sample"
   },
   "value": {
-    "Description": "The event code (also known as trigger code or event ID) associated with the event.",
+    "Description": "Numeric code assigned during conversion to the source locomotion label in trial_type. The same 20 codes apply across recordings.",
     "LongName": "Event marker value",
     "Levels": {
       "1": "LW",
@@ -40,7 +40,7 @@
     }
   },
   "trial_type": {
-    "Description": "The type, category, or name of the event.",
+    "Description": "Source locomotion state or transition label. A slash separates successive states. The README gives inferred readings of the abbreviations.",
     "LongName": "Event category"
   }
 }

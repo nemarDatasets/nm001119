@@ -1,22 +1,24 @@
 # High-density EMG, IMU, Kinetic, and Kinematic Open-Source Dataset
 
-## What this dataset is
+## Locomotion subset with raw EMG and tibial IMU only
 
-This is a partial BIDS conversion of the Figshare record of the same title. It contains 20 high-density surface EMG recordings with tibial IMU channels, from 10 participants walking on level ground, stairs and ramps. The kinetic and kinematic data named in the title are **not** in this release.
+**The kinetic and kinematic data were not converted.** The title above and the `Name` field reproduce the full Figshare title. This BIDS release contains 20 recordings from 10 participants, with locomotion labels. Each BDF contains 64 EMG channels and 6 auxiliary IMU channels. There are no separate force, marker or joint data channels.
 
-- 10 participants (`sub-01` to `sub-10`), no session level, 2 recordings each, 1.7075 hours in total.
+- 10 participants (`sub-01` to `sub-10`), no session level, 2 recordings each, 1.7075 hours including end padding (6,147 seconds).
 - `task-levelground`: level-ground walking, stand-to-walk, sit-to-stand-to-walk and sidestepping.
 - `task-stairsramps`: stair and ramp ascent and descent.
-- 70 channels per recording, all sampled at 2000 Hz.
+- 70 channels per recording, acquired and stored at 2000 Hz.
 
 | Channels | BIDS type | Units | Content |
 |---|---|---|---|
 | `EMG_ch1` to `EMG_ch64` | EMG | V | 64-channel electrode grid on the right lower leg |
-| `IMU_ch1` to `IMU_ch6` | MISC | n/a | 6-axis IMU (3D acceleration and angular velocity) below the knee; units and axis order are not given here |
+| `IMU_ch1` to `IMU_ch6` | MISC | n/a | 6-axis IMU (3D acceleration and angular velocity) below the knee in source channel order |
 
-## What was not converted
+The BDF headers express EMG in microvolts (`uV`). The channel tables use volts (V), so multiply BDF physical EMG values by 10⁻⁶ to obtain volts. The IMU channels retain the numeric scale of the source table. The article and Figshare README do not specify the axis order or physical units for these numbered columns. The IMU unit fields are blank in BDF and `n/a` in the channel tables. Do not apply the EMG conversion factor to IMU values.
 
-The Figshare record also holds motion-capture marker positions, ground reaction forces, inverse kinematics and inverse dynamics, foot-event time stamps, segmented trials and example MATLAB scripts. None of these are in this repository. They are in the participant archives (`P01.zip` to `P10.zip`) at https://doi.org/10.6084/m9.figshare.22227337.v2.
+## Where to find the omitted data
+
+Open the [Figshare version 2 files](https://doi.org/10.6084/m9.figshare.22227337.v2) and select the participant archives (`P01.zip` through `P10.zip`). They contain motion-capture marker trajectories (`.trc`), ground reaction forces (`.mot`), inverse kinematics and inverse dynamics results, segmented trials and foot-event times. Those data remain upstream. The four MATLAB scripts, source README and electrode layout drawing are separate files on Figshare and are also omitted.
 
 ## Source
 
@@ -25,17 +27,17 @@ The Figshare record also holds motion-capture marker positions, ground reaction 
 
 ## Conversion
 
-The source provides the raw EMG and IMU signals as MATLAB `SensorData` files, one for level ground and one for stairs and ramps per participant. They were written to BDF with MNE-BIDS 0.20.0, with EMG scaled by 286 nV per least significant bit, the factor given in the article. BDF stores whole one-second records, so each file is padded to the next full second; `RecordingDuration` in each `*_emg.json` gives the time of the last source sample, and a `BAD_ACQ_SKIP` annotation in each BDF is not repeated in `*_events.tsv`.
+The conversion used 20 raw MATLAB sensor tables, two per participant. The 10 level-ground files end in `_LG_SensorData.mat`. The stairs and ramps files end in `_SR_SensorData.mat` (8 files) or `SensorDataSR.mat` (2 files). They were written to BDF with MNE-BIDS 0.20.0, with EMG scaled by 286 nV per least significant bit, the factor given in the article. These BDF files use one-second records with padding to the next full second. `RecordingDuration` in each `*_emg.json` gives the time of the last source sample, and a `BAD_ACQ_SKIP` annotation in each BDF is not repeated in `*_events.tsv`.
 
 ## Recording setup
 
-EMG was acquired with a Sessantaquattro amplifier (OT Bioelettronica) and a custom 64-channel grid; the IMU was an ICM-20602 (TDK). The Figshare record describes the EMG as bipolar.
+EMG was acquired with a Sessantaquattro amplifier (OT Bioelettronica) and a custom 64-channel grid. The IMU was an ICM-20602 (TDK). The Figshare record describes the EMG as bipolar.
 
-Five EMG channels hold a constant value for a whole recording, in the source files as well, and are marked `bad` in `*_channels.tsv`: `EMG_ch34` in `sub-04` `task-levelground`, and `EMG_ch61` to `EMG_ch64` in `sub-05` `task-stairsramps`.
+Five EMG channels hold a constant value for a whole recording. The `*_channels.tsv` tables mark these channels as `bad` for `EMG_ch34` in `sub-04` `task-levelground`, and `EMG_ch61` to `EMG_ch64` in `sub-05` `task-stairsramps`.
 
 ## Events
 
-The `*_events.tsv` files hold 3796 locomotion-state events. `trial_type` keeps the source label and `value` is its numeric code (listed in `events.json`). A label such as `LW/RA` marks a transition from the first state to the second. The article does not define the abbreviations; the readings below are inferred from the activities it describes.
+The `*_events.tsv` files hold 3,796 locomotion-state events. These describe activity states, not heel strikes or toe-offs. `trial_type` keeps the source label. The conversion assigns one of 20 numeric codes in `value` (listed in `events.json`). A label such as `LW/RA` marks a transition from the first state to the second. The article does not define the abbreviations. The readings below are inferred from the activities it describes.
 
 | Label | Reading | Label | Reading |
 |---|---|---|---|
@@ -54,7 +56,7 @@ CC-BY-4.0, matching the source record. The full text is in `LICENSE`.
 
 ## Privacy
 
-All 20 BDF files were read in full (headers and every annotation). Patient and recording fields hold only `X` placeholders, the start date is the placeholder 01.01.85, and the annotations contain only the event labels above and `BAD_ACQ_SKIP`. The NEMAR identifier screen reported these files as incomplete because it reached its annotation read limit. `acq_time` is `n/a` in every `*_scans.tsv`. `participants.tsv` gives sex, age, weight, height and IMU placement distances.
+The 20 BDF files use placeholder patient and recording identifiers and the placeholder start date 01.01.85. Their 3,816 annotations comprise 3,796 locomotion labels and 20 padding markers (`BAD_ACQ_SKIP`). The NEMAR identifier screen reported these files as incomplete because it reached its annotation read limit. `acq_time` is `n/a` in every `*_scans.tsv`. `participants.tsv` gives sex, age, weight, height and IMU placement distances.
 
 ## File layout
 

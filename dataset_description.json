@@ -15,7 +15,7 @@
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.13",
+  "Version": "1.0.14",
   "EthicsApprovals": [
     "The experimental evaluations were approved by the research ethics committee at Imperial College London (21IC6941) and were conducted according to the declaration of Helsinki. Each participant was briefed and provided with an information form to inform them of the procedure and potential risks before engaging in the experiment. Written informed consent was provided to all participants prior to their participation."
   ],
@@ -30,5 +30,5 @@
       "Version": "2"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the Figshare dataset and Scientific Data article in ReferencesAndLinks when using this locomotion subset. The registered title in Name covers the full Figshare release. This conversion includes only right-leg high-density EMG and tibial IMU signals with locomotion labels. Kinetic and kinematic datasets remain on Figshare."
 }

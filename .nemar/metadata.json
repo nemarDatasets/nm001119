@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density EMG, IMU, Kinetic, and Kinematic Open-Source Dataset",
-  "description": "A partial BIDS conversion of an open dataset of high-density surface electromyography (64-channel grid on the right lower leg) with tibial IMU channels. Ten participants performed locomotion tasks including level-ground walking, stand-to-walk, sit-to-stand-to-walk, sidestepping, and stair and ramp ascent and descent. The release contains 20 recordings (about 1.7 hours) sampled at 2000 Hz, annotated with locomotion-state events.",
-  "methods_description": "EMG was recorded with a Sessantaquattro amplifier (OT Bioelettronica) and a custom 64-channel electrode grid. A 6-axis ICM-20602 IMU (TDK) was placed below the knee. All channels were sampled at 2000 Hz. Source MATLAB files were converted to BDF with MNE-BIDS, with EMG scaled by 286 nV per least significant bit.",
+  "description": "This dataset is a BIDS conversion of the locomotion subset of an open-source collection of high-density electromyography (HD-EMG) and inertial recordings. It contains 20 recordings from 10 participants, each with 64 right lower-leg EMG channels and a 6-axis tibial IMU, sampled at 2000 Hz. Recordings cover level-ground walking, sidestepping, sit-to-stand transitions, and stair and ramp ascent and descent, with locomotion-state event labels. The kinetic and kinematic data from the original release were not converted and remain on Figshare.",
+  "methods_description": "EMG was acquired with a Sessantaquattro amplifier (OT Bioelettronica) and a custom 64-channel electrode grid on the right lower leg. A TDK ICM-20602 IMU was placed below the knee. Signals were recorded at 2000 Hz and written to BDF with MNE-BIDS, with EMG scaled by 286 nV per least significant bit. Participants performed level-ground and stairs/ramps locomotion tasks with state labels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,7 +27,7 @@
       "term": "high-density EMG"
     },
     {
-      "term": "IMU"
+      "term": "inertial measurement unit"
     },
     {
       "term": "Locomotion",
@@ -86,5 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "842792febbed802e123f88d37a44e8ad46a10489505af809de0fd226b4b11756"
+  "source_hash": "63d4e419d1e431b07df2a7191de83b0ec7c6b7ca0eac82af9d014cc176dcc5e7"
 }

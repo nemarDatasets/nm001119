@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density EMG, IMU, Kinetic, and Kinematic Open-Source Dataset",
-  "description": "This dataset is a BIDS conversion of the locomotion subset of an open-source collection of high-density electromyography (HD-EMG) and inertial recordings. It contains 20 recordings from 10 participants, each with 64 right lower-leg EMG channels and a 6-axis tibial IMU, sampled at 2000 Hz. Recordings cover level-ground walking, sidestepping, sit-to-stand transitions, and stair and ramp ascent and descent, with locomotion-state event labels. The kinetic and kinematic data from the original release were not converted and remain on Figshare.",
-  "methods_description": "EMG was acquired with a Sessantaquattro amplifier (OT Bioelettronica) and a custom 64-channel electrode grid on the right lower leg. A TDK ICM-20602 IMU was placed below the knee. Signals were recorded at 2000 Hz and written to BDF with MNE-BIDS, with EMG scaled by 286 nV per least significant bit. Participants performed level-ground and stairs/ramps locomotion tasks with state labels.",
+  "description": "This dataset provides high-density surface electromyography (64-channel grid on the right lower leg) and tibial inertial measurement unit recordings from 10 participants performing locomotion activities. Activities include level-ground walking, stand-to-walk and sit-to-stand-to-walk transitions, sidestepping, and stair and ramp ascent and descent. This BIDS release is a locomotion subset of a larger Figshare release and includes locomotion state event labels. The kinetic and kinematic data remain on Figshare.",
+  "methods_description": "EMG was recorded with a Sessantaquattro amplifier (OT Bioelettronica) and a custom 64-channel electrode grid on the right lower leg, and a 6-axis ICM-20602 IMU was placed below the knee. Signals were acquired at 2000 Hz. Twenty raw MATLAB sensor tables were converted to BDF with MNE-BIDS, with EMG scaled at 286 nV per least significant bit.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -76,7 +76,7 @@
     "emg"
   ],
   "sizes": [
-    "2.41 GB (22 files)"
+    "2.41 GB (21 files)"
   ],
   "formats": [
     ".bdf",
@@ -86,5 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "63d4e419d1e431b07df2a7191de83b0ec7c6b7ca0eac82af9d014cc176dcc5e7"
+  "source_hash": "d43df831c7293a7f61fcdf4452f3df767acf25ab2e1cd4d56a16501dd47012cf"
 }
